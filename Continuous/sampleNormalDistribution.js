@@ -115,7 +115,7 @@ class sampleNormalDistribution extends baseModal {
                     increment: "selectRandomSeedRad",
                     value: "selectRandomSeed",
                     state: "checked",
-					style: "ml-3",
+					style: "ms-3",
                     extraction: "ValueAsIs",
                 })
             },
@@ -126,7 +126,7 @@ class sampleNormalDistribution extends baseModal {
                     increment: "selectFixedRandomSeedRad",
                     value: "selectFixedRandomSeed",
                     //state: "checked",
-					style: "ml-3",
+					style: "ms-3",
                     extraction: "ValueAsIs",
                 })
             },
@@ -137,7 +137,7 @@ class sampleNormalDistribution extends baseModal {
                     min: 1,
                     max: 9999999,
                     step: 1,
-                    style: "ml-5",                    
+                    style: "ms-5",                    
                     value: 12345,
                     extraction: "NoPrefix|UseComma"
                 })
